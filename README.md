@@ -1,4 +1,4 @@
-# QueryPdf-using-google-gemini-ai
+# Chat with Pdf-using-google-gemini-ai
 - AI-Powered PDF Interaction – Integrates Google Gemini (or similar LLM) with a PDF parser so users can upload documents and directly ask questions in natural language, eliminating manual searching or scrolling.
 - Smart Features & Applications – Supports summarization, keyword extraction, contextual Q&A, and multi-PDF analysis, making it useful for students, researchers, and professionals handling large volumes of    information.
 
